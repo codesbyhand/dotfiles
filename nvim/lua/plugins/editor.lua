@@ -6,6 +6,13 @@ return {
 		priority = 1000,
 		lazy = false,
 		opts = {
+			lazygit = {
+				os = { editPreset = "nvim-remote" },
+				gui = {
+					-- set to an empty string "" to disable icons
+					nerdFontsVersion = "3",
+				},
+			},
 			notifier = { enabled = true },
 			explorer = { enabled = true },
 			bigfile = { enabled = true },
