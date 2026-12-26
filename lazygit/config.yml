@@ -1,6 +1,6 @@
 git:
   diffRenderers:
-    - command: C:/Users/nikre/AppData/Local/Microsoft/WinGet/Packages/dandavison.delta_Microsoft.Winget.Source_8wekyb3d8bbwe/delta-0.23.0-x86_64-pc-windows-msvc/delta.exe --dark --paging=never --line-numbers
+    - command: delta --dark --paging=never --line-numbers
 os:
   edit: 'nvim --headless --server "%NVIM%" --remote-send "q" && nvim --headless --server "%NVIM%" --remote {{filename}}'
   editAtLine: 'nvim --headless --server "%NVIM%" --remote-send "q" && nvim --headless --server "%NVIM%" --remote {{filename}} && nvim --headless --server "%NVIM%" --remote-send ":{{line}}<CR>"'
